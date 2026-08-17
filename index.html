@@ -1,0 +1,78 @@
+<html>
+<head>
+    <title>EV Charge Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EV Charge Finder</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="st.html">Stations</a>
+        <a href="mybook.html">My Bookings</a>
+        <a href="stdash.html">Station</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Find a charging station before your battery runs low.</h2>
+    <p>Check your estimated range and find a nearby EV charging station.</p>
+
+    <a href="st.html" class="button">Find Stations</a>
+</section>
+
+<section class="box">
+
+    <h2>Check Your Battery Range</h2>
+
+    <label>Current Battery (%)</label>
+    <input type="number" id="battery" placeholder="Example: 30">
+
+    <label>Vehicle Range at 100% (km)</label>
+    <input type="number" id="vehicleRange" placeholder="Example: 350">
+
+    <button onclick="calculateRange()">Calculate Range</button>
+
+    <p id="rangeResult"></p>
+
+    <div id="ghatWarning" class="warning">
+    </div>
+
+</section>
+
+<section class="box">
+
+    <h2>How It Works</h2>
+
+    <div class="three-box">
+
+        <div>
+            <h3>1. Check Range</h3>
+            <p>Enter your battery percentage and vehicle range.</p>
+        </div>
+
+        <div>
+            <h3>2. Find Station</h3>
+            <p>Search for nearby charging stations and check availability.</p>
+        </div>
+
+        <div>
+            <h3>3. Book</h3>
+            <p>Select a station and reserve a charging slot.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    Find EV charger before your car says NO to drive!
+</footer>
+
+<script src="js1.js"></script>
+
+</body>
+</html>

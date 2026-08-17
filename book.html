@@ -1,0 +1,63 @@
+<html>
+<head>
+    <title>Book Charging Slot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EV Charge Finder</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="st.html">Stations</a>
+        <a href="mybook.html">My Bookings</a>
+        <a href="stdash.html">Station</a>
+    </nav>
+</header>
+
+<section class="box">
+
+    <h2>Book Your Charging Slot</h2>
+
+    <p>
+        Selected Station:
+        <b id="selectedStation">Green Charge Adyar</b>
+    </p>
+
+    <form id="bookingForm">
+
+        <label>Name</label>
+        <input type="text" id="userName" placeholder="Enter your name">
+
+        <label>Car Number</label>
+        <input type="text" id="carNumber" placeholder="Enter car number">
+
+        <label>Vehicle Model</label>
+        <input type="text" id="vehicleModel" placeholder="Enter vehicle model">
+
+        <label>Date</label>
+        <input type="date" id="bookingDate">
+
+        <label>Time</label>
+        <input type="time" id="bookingTime">
+
+        <button type="submit">Confirm Booking</button>
+
+    </form>
+
+    <p id="bookingMessage"></p>
+
+    <div id="bookingCard"></div>
+
+</section>
+
+<footer>
+    EV Charge Finder
+</footer>
+
+<script src="js1.js"></script>
+
+</body>
+</html>

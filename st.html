@@ -1,0 +1,123 @@
+<html>
+<head>
+    <title>Charging Stations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EV Charge Finder</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="st.html">Stations</a>
+        <a href="mybook.html">My Bookings</a>
+        <a href="stdash.html">Station</a>
+    </nav>
+</header>
+
+<section class="box">
+
+    <h2>Nearby Charging Stations</h2>
+
+    <input type="text" id="searchStation"
+           placeholder="Search station or location..."
+           onkeyup="searchStations()">
+
+    <div class="filters">
+
+        <button onclick="filterStations('all')">All</button>
+        <button onclick="filterStations('AC')">AC</button>
+        <button onclick="filterStations('DC')">DC</button>
+        <button onclick="filterStations('available')">Available</button>
+
+    </div>
+
+    <div class="station-container">
+
+        <div class="station-card"
+             data-name="Green Charge Adyar"
+             data-type="DC"
+             data-available="yes">
+
+            <h3>Green Charge Adyar</h3>
+            <p>📍 Adyar, Mangalore</p>
+            <p>🔌 DC Fast Charging</p>
+            <p>⚡ 120 kW</p>
+            <p>Connector: CCS</p>
+            <p class="available">🟢 4 / 8 Available</p>
+
+            <a href="stdetail.html?station=Green Charge Adyar"
+               class="button">
+                View Details
+            </a>
+
+        </div>
+
+        <div class="station-card"
+             data-name="EV Power Hub"
+             data-type="AC"
+             data-available="yes">
+
+            <h3>EV Power Hub</h3>
+            <p>📍 Hampankatta, Mangalore</p>
+            <p>🔌 AC Charging</p>
+            <p>⚡ 22 kW</p>
+            <p>Connector: Type 2</p>
+            <p class="available">🟢 6 / 8 Available</p>
+
+            <a href="stdetail.html?station=EV Power Hub"
+               class="button">
+                View Details
+            </a>
+
+        </div>
+
+        <div class="station-card"
+             data-name="Charge Point Kulshekar"
+             data-type="DC"
+             data-available="yes">
+
+            <h3>Charge Point Kulshekar</h3>
+            <p>📍 Kulshekar, Mangalore</p>
+            <p>🔌 DC Fast Charging</p>
+            <p>⚡ 60 kW</p>
+            <p>Connector: CCS</p>
+            <p class="available">🟢 2 / 6 Available</p>
+
+            <a href="stdetail.html?station=Charge Point Kulshekar"
+               class="button">
+                View Details
+            </a>
+
+        </div>
+
+        <div class="station-card"
+             data-name="GreenVolt Surathkal"
+             data-type="DC"
+             data-available="no">
+
+            <h3>GreenVolt Surathkal</h3>
+            <p>📍 Surathkal, Mangalore</p>
+            <p>🔌 DC Fast Charging</p>
+            <p>⚡ 100 kW</p>
+            <p>Connector: CCS</p>
+            <p class="not-available">🔴 0 / 6 Available</p>
+
+            <button disabled>Currently Full</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    EV Charge Finder
+</footer>
+
+<script src="js1.js"></script>
+
+</body>
+</html>
